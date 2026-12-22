@@ -30,20 +30,20 @@ if (yearElement) {
 
 const projects = {
   "tigo-semana-santa": {
-    category: "ADVERTISING · DIGITAL DYNAMIC",
-    title: "Tigo Holy Week Dynamic",
-    description: "A seasonal social media dynamic supported by audiovisual content for digital platforms. The selected project results recorded 580.9K views.",
-    role: "Audiovisual content creation for a social media dynamic.",
+    category: "PUBLICIDAD · DINÁMICA DIGITAL",
+    title: "Dinámica de Tigo para la Semana Santa",
+    description: "Una campaña de temporada en redes sociales respaldada por contenido audiovisual para plataformas digitales. Los resultados del proyecto seleccionado registraron 580.9 mil visitas.",
+    role: "Creación de contenido audiovisual para una dinámica de redes sociales.",
     video: "B3s9Q4wlHuY",
     instagramEmbed: "",
     orientation: "vertical"
   },
 
   "navidad-tigo": {
-    category: "ADVERTISING · SEASONAL DYNAMIC",
-    title: "Tigo Christmas Dynamic",
-    description: "Seasonal audiovisual content developed for Tigo's Christmas social media dynamic and digital communication. The selected project results recorded 441K views.",
-    role: "Audiovisual content creation for a seasonal social media dynamic.",
+    category: "PUBLICIDAD · DINÁMICA DE TEMPORADA",
+    title: "Tigo Dinámica Navidad ",
+    description: "Contenido audiovisual de época desarrollado para la campaña navideña de Tigo en redes sociales y comunicación digital. Los resultados del proyecto seleccionado registraron 441 mil visitas.",
+    role: "Creación de contenido audiovisual para una campaña dinámica de redes sociales de época.",
     video: "",
     instagramEmbed: "https://www.instagram.com/reel/DSpufETERTy/",
     orientation: "vertical"
@@ -51,39 +51,39 @@ const projects = {
 
   "gaitas": {
     category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
-    title: "San Ignacio Gaitas Social Media Dynamics",
-    description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
-    role: "Audiovisual content creation for social media.",
+    title: "Dinámica de redes sociales San Ignacio Gaitas",
+    description: "Contenido audiovisual creado para una campaña en redes sociales desarrollada por la marca Once Once en colaboracion con San Ignacio. Los resultados del proyecto seleccionado registraron 175 mil visitas.",
+    role: "Creación de contenido audiovisual para redes sociales.",
     video: "",
     instagramEmbed: "https://www.instagram.com/reel/DRajMoNDvB7/",
     orientation: "vertical"
   },
 
   "once-once": {
-    category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
-    title: "Once Once Social Media Dynamics",
-    description: "Promotional video content created for a social media dynamic by Once Once at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
-    role: "Audiovisual content creation for social media.",
+    category: "CONTENIDO DIGITAL · DINÁMICA DE LAS REDES SOCIALES",
+    title: "Dinámica de las redes sociales Once Once",
+    description: "Contenido de video promocional creado para una campaña en redes sociales de Once Once en el centro comercial San Ignacio. Los resultados del proyecto seleccionado registraron 144 mil visitas.",
+    role: "Creación de contenido audiovisual para redes sociales.",
     video: "",
     instagramEmbed: "https://www.instagram.com/reel/DTYvazAjvPN/",
     orientation: "vertical"
   },
 
   "panque": {
-    category: "COMMERCIAL CONTENT",
-    title: "Panque Temptation",
-    description: "A commercial audiovisual piece developed for brand communication. The selected project results recorded 86.4K views.",
-    role: "Commercial audiovisual content creation.",
+    category: "CONTENIDO COMERCIAL",
+    title: "Panque Provocacion",
+    description: "Una pieza audiovisual comercial desarrollada para la comunicación de marca. Los resultados del proyecto seleccionado registraron 86.4 mil visitas.",
+    role: "Creación de contenido audiovisual para empresas.",
     video: "",
     instagramEmbed: "https://www.instagram.com/reel/DTd_haxjqG7/?hl=es",
     orientation: "vertical"
   },
 
   "2100": {
-    category: "VERTICAL SERIES · DYSTOPIAN FICTION",
+    category: "SERIE VERTICAL · FICCIÓN DISTÓPICA",
     title: "2100 — Efecto Pigmalión Producciones",
-    description: "A dystopian vertical series developed as an audiovisual narrative project, with a related theatrical stage production.",
-    role: "Director of Photography, video editor and screenwriter for the series; assistant theatre director for the stage production.",
+    description: "Una serie distópica vertical desarrollada como un proyecto narrativo audiovisual, con una producción teatral correspondiente.",
+    role: "Director de fotografía, editor de video y guionista de la serie; asistente de dirección de teatro en la producción teatral.",
     video: "",
     instagramEmbed: "https://www.instagram.com/p/DencoxjxC6s/",
     orientation: "vertical"
@@ -91,9 +91,9 @@ const projects = {
 
   "tjireh": {
     category: "CINEMA & THEATRE · CARACAS",
-    title: "T-Jireh School",
-    description: "A cinema-theatre production for T-Jireh School in Caracas, combining stage performance with a cinematographic visual approach.",
-    role: "Camera operator and Director of Photography.",
+    title: "Escuela T-Jireh",
+    description: "Una producción de cine-teatro para la Escuela T-Jireh de Caracas, que combina la actuación teatral con un enfoque visual cinematográfico.",
+    role: "Camarógrafo y director de fotografía.",
     video: "Vk9UXniGd88",
     instagramEmbed: "",
     orientation: "horizontal"
