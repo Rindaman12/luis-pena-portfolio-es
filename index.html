@@ -425,3 +425,225 @@
 
 </body>
 </html>
+
+<script>
+(() => {
+  const translations = {
+    "ADVERTISING": "PUBLICIDAD",
+    "DIGITAL DYNAMIC": "DINÁMICA DIGITAL",
+    "SEASONAL DYNAMIC": "DINÁMICA DE TEMPORADA",
+    "SOCIAL MEDIA DYNAMICS": "DINÁMICAS EN REDES SOCIALES",
+    "DIGITAL CONTENT": "CONTENIDO DIGITAL",
+    "COMMERCIAL CONTENT": "CONTENIDO COMERCIAL",
+    "VERTICAL SERIES": "SERIE VERTICAL",
+    "DYSTOPIAN FICTION": "FICCIÓN DISTÓPICA",
+    "CINEMA & THEATRE": "CINE Y TEATRO",
+    "BRAND / COMMERCIAL": "MARCA / COMERCIAL",
+    "DIGITAL CAMPAIGNS": "DINÁMICAS DIGITALES",
+    "BRANDED CONTENT": "CONTENIDO DE MARCA",
+    "SOCIAL PROJECT": "PROYECTO SOCIAL",
+    "COMMERCIAL / BRAND": "COMERCIAL / MARCA",
+
+    "Tigo Holy Week Dynamic": "Dinámica de Semana Santa — Tigo",
+    "Tigo Christmas Dynamic": "Dinámica de Navidad — Tigo",
+    "San Ignacio Gaitas Social Media Dynamics": "Dinámica de Gaitas — San Ignacio",
+    "Once Once Social Media Dynamics": "Dinámicas de Once Once",
+    "Panque Temptation": "Tentación Panque",
+    "2100 — Efecto Pigmalión Producciones": "2100 — Efecto Pigmalión Producciones",
+    "T-Jireh School": "Escuela T-Jireh",
+
+    "Selected audiovisual work associated with Arcos Dorados.": "Selección de trabajos audiovisuales realizados para Arcos Dorados.",
+    "Commercial and digital campaign content created for Tigo.": "Contenido comercial y digital creado para Tigo.",
+    "Selected audiovisual work associated with Toyota Dealership.": "Selección de trabajos audiovisuales realizados para Toyota.",
+    "Audiovisual content developed for digital communication and social media.": "Contenido audiovisual desarrollado para comunicación digital y redes sociales.",
+    "Selected branded audiovisual content.": "Selección de contenido audiovisual de marca.",
+    "A selection of twelve audiovisual projects created for Borifor.": "Selección de proyectos audiovisuales realizados para Borifor.",
+    "Selected commercial audiovisual content.": "Selección de contenido audiovisual comercial.",
+    "Audiovisuals projects created in connection with Casa Ronald.": "Proyectos audiovisuales realizados en colaboración con Casa Ronald.",
+
+    "VIEW ON INSTAGRAM ↗": "VER EN INSTAGRAM ↗",
+    "VIDEO / IMAGE PLACEHOLDER": "ESPACIO PARA VÍDEO / IMAGEN",
+    "Projects for this client will be added soon.": "Próximamente se añadirán proyectos de este cliente.",
+
+    "Audiovisual content creation for a social media dynamic.": "Creación de contenido audiovisual para una dinámica en redes sociales.",
+    "Audiovisual content creation for a seasonal social media dynamic.": "Creación de contenido audiovisual para una dinámica de temporada en redes sociales.",
+    "Audiovisual content creation for social media.": "Creación de contenido audiovisual para redes sociales.",
+    "Commercial audiovisual content creation.": "Creación de contenido audiovisual comercial.",
+    "Director of Photography, video editor and screenwriter for the series; assistant theatre director for the stage production.": "Director de fotografía, editor de vídeo y guionista de la serie; asistente de dirección en la producción teatral.",
+    "Camera operator and Director of Photography.": "Operador de cámara y director de fotografía.",
+
+    "McDonald's Saw Everything in Me: Rafael Saavedra": "McDonald's vio todo lo que hay en mí: Rafael Saavedra",
+    "Coffee Party Caracas Recap": "Resumen de Coffee Party Caracas",
+    "McDonald's 40th Anniversary": "40.º aniversario de McDonald's",
+    "How to Apply to Work With Us": "Cómo postularse para trabajar con nosotros",
+    "McDonald's Saw Everything I Am: Andrew": "McDonald's vio todo lo que soy: Andrew",
+    "McDonald's Saw Everything in Me: Trailer": "McDonald's vio todo lo que hay en mí: tráiler",
+    "McDonald's Saw Everything I Am: Luis Lara": "McDonald's vio todo lo que soy: Luis Lara",
+    "Ambassador's Dictionary": "Diccionario de embajadores",
+    "What to Do at an Open House": "Qué hacer en una jornada de puertas abiertas",
+    "Global Shining Light": "Una luz que brilla en el mundo",
+    "Founder's Day 2025": "Día del fundador 2025",
+    "2026 Sales Cup": "Copa de ventas 2026",
+    "Christmas Eve Tips 2025": "Consejos para Nochebuena 2025",
+    "Chocolate Day": "Día del chocolate",
+    "Venezuelan National Team": "Selección nacional de Venezuela",
+    "What Makes You Happy?": "¿Qué te hace feliz?",
+    "Youth Day": "Día de la juventud",
+    "Tigo Social Media Dynamic": "Dinámica de Tigo en redes sociales",
+    "Infusion Day": "Día de la infusión",
+    "Tigo Carnival": "Carnaval con Tigo",
+    "Valentine's Day with Tigo": "Día de San Valentín con Tigo",
+    "Tell Us What Made You Happy": "Cuéntanos qué te hizo feliz",
+    "San Ignacio Gaitas Social Media Dynamic": "Dinámica de Gaitas — San Ignacio",
+    "Once Once San Ignacio Mall Dynamic": "Dinámica de Once Once — Centro Comercial San Ignacio",
+    "Cake Temptation 1": "Tentación de torta 1",
+    "Marielitas Christmas Campaign": "Dinámica navideña de Marielitas",
+    "SpongeBob Collaboration Dynamic": "Dinámica de colaboración con Bob Esponja",
+    "SpongeBob Collaboration": "Colaboración con Bob Esponja",
+    "SpongeBob Movie Theaters Recap": "Resumen de la película de Bob Esponja en cines",
+    "La Guaira Beach Dynamic 3": "Dinámica de Playa La Guaira 3",
+    "Plan B Dynamic": "Dinámica Plan B",
+    "Kurios Competition Dynamic": "Dinámica del concurso Kurios",
+    "Marielitas Temptation": "Tentación Marielitas",
+    "Temptation 1": "Tentación 1",
+    "La Guaira Beach Dynamic 4": "Dinámica de Playa La Guaira 4",
+    "Panettone Temptation 2": "Tentación de panettone 2",
+    "Marielitas Christmas Temptation": "Tentación navideña de Marielitas",
+    "La Guaira Beach Dynamic": "Dinámica de Playa La Guaira",
+    "La Guaira Beach Dynamic 2": "Dinámica de Playa La Guaira 2",
+    "San Ignacio Recap": "Resumen de San Ignacio",
+
+    "EGR Valve 2026": "Válvula EGR 2026",
+    "2026 Vehicle Fleet": "Flota de vehículos 2026",
+    "Preventive Maintenance 2026": "Mantenimiento preventivo 2026",
+    "5 Things You Didn't Know About the Yaris Cross": "5 cosas que no sabías del Yaris Cross",
+    "Extend Your Vehicle Warranty in 2026": "Extiende la garantía de tu vehículo en 2026",
+    "Yaris Cross Trend 2026": "Yaris Cross Trend 2026",
+    "Your Toyota Insurance Policy 2026": "Tu póliza de seguro Toyota 2026",
+    "Valentine's Day 2026": "Día de San Valentín 2026",
+    "Carnival 2026": "Carnaval 2026",
+    "Treat Your Toyota": "Cuida tu Toyota",
+    "Used Toyota": "Toyota usado",
+    "Replace Your Airbag": "Reemplaza tu airbag",
+    "We Are Ltocars Aragua": "Somos Ltocars Aragua",
+    "2026 Goal": "Objetivo 2026",
+    "Toyota Used Car Fair": "Feria de vehículos usados Toyota",
+    "A Gift for Your Toyota": "Un regalo para tu Toyota",
+    "Starting 2026": "Comenzando 2026",
+    "Toyota App": "Aplicación Toyota",
+    "Scheduled Maintenance": "Mantenimiento programado",
+    "Scheduled Maintenance 2026": "Mantenimiento programado 2026",
+    "Meet Kinto": "Conoce Kinto",
+
+    "Share the Link": "Comparte el enlace",
+    "Hot Dogs": "Perros calientes",
+    "Willie Mays Promotion": "Promoción de Willie Mays",
+    "No More Excuses": "No más excusas",
+    "Here's How You Solve It": "Así es como puedes resolverlo",
+
+    "New Look 2": "Nuevo look 2",
+    "Valentine's Day Feature": "Especial de San Valentín",
+    "New Look Teaser": "Avance del nuevo look",
+    "Trend Letty": "Tendencia Letty",
+    "New Look": "Nuevo look",
+
+    "Cyclist Day": "Día del ciclista",
+    "Transition Borifor 3": "Transición Borifor 3",
+    "Borifor Social Media Dynamic": "Dinámica de Borifor en redes sociales",
+    "Holy Week Is Coming 2": "Se acerca Semana Santa 2",
+    "Holy Week Is Coming": "Se acerca Semana Santa",
+    "Starting a CrossFit Routine": "Comenzando una rutina de CrossFit",
+    "Vinotinto Social Media Dynamic": "Dinámica de la Vinotinto en redes sociales",
+    "Transition Borifor": "Transición Borifor",
+    "Things to Know About CrossFit": "Lo que debes saber sobre CrossFit",
+    "Transition Borifor 2": "Transición Borifor 2",
+    "Freshness and Comfort": "Frescura y comodidad",
+    "Borifor Keeps You Cool": "Borifor te mantiene fresco",
+    "Train with Borifor": "Entrena con Borifor",
+
+    "How a Cardboard Box Is Made": "Cómo se fabrica una caja de cartón",
+    "Your Box Manufacturing Process": "Tu proceso de fabricación de cajas",
+    "Durable Boxes": "Cajas resistentes",
+    "How to Request a Quote": "Cómo solicitar una cotización",
+
+    "How Many Diapers Does Your Baby Need?": "¿Cuántos pañales necesita tu bebé?",
+    "The Treasure at the End of the Rainbow": "El tesoro al final del arcoíris",
+    "Happy Mother's Day": "Feliz Día de las Madres",
+
+    "Welcome to Casa Ronald": "Bienvenidos a Casa Ronald",
+    "A Visit to Casa Ronald": "Una visita a Casa Ronald",
+    "Mothers at Casa Ronald": "Madres en Casa Ronald",
+    "Casa Ronald Campaign": "Proyecto de Casa Ronald"
+  };
+
+  const translateText = (value) => {
+    if (!value) return value;
+
+    if (translations[value]) {
+      return translations[value];
+    }
+
+    if (value.startsWith("Audiovisual project. Views:")) {
+      return value
+        .replace("Audiovisual project. Views:", "Proyecto audiovisual. Visualizaciones:")
+        .replace(". Likes:", ". Me gusta:")
+        .replace(". Position:", ". Rol:")
+        .replace("Filmmaker & Editor", "Realizador audiovisual y editor")
+        .replace("Filmmaker and Editor", "Realizador audiovisual y editor")
+        .replace("Filmmaker", "Realizador audiovisual")
+        .replace("Editor", "Editor");
+    }
+
+    return value;
+  };
+
+  const translateNode = (node) => {
+    if (node.nodeType === Node.TEXT_NODE) {
+      const translated = translateText(node.nodeValue.trim());
+
+      if (translated !== node.nodeValue.trim()) {
+        node.nodeValue = node.nodeValue.replace(node.nodeValue.trim(), translated);
+      }
+
+      return;
+    }
+
+    if (node.nodeType === Node.ELEMENT_NODE) {
+      if (node.matches("iframe")) {
+        return;
+      }
+
+      if (node.hasAttribute("aria-label")) {
+        node.setAttribute(
+          "aria-label",
+          translateText(node.getAttribute("aria-label"))
+        );
+      }
+
+      node.childNodes.forEach(translateNode);
+    }
+  };
+
+  const translatePage = () => {
+    document.body.childNodes.forEach(translateNode);
+  };
+
+  const observer = new MutationObserver((mutations) => {
+    mutations.forEach((mutation) => {
+      mutation.addedNodes.forEach(translateNode);
+
+      if (mutation.type === "characterData") {
+        translateNode(mutation.target);
+      }
+    });
+  });
+
+  observer.observe(document.body, {
+    childList: true,
+    subtree: true,
+    characterData: true
+  });
+
+  translatePage();
+})();
+</script>
