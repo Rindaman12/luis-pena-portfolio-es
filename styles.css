@@ -955,7 +955,7 @@ h1 {
    ========================================================= */
 
 /* Selected Work — Instagram links */
-.instagram-link {
+.project-external-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -966,11 +966,11 @@ h1 {
   transition: color .2s, opacity .2s;
 }
 
-.instagram-link:hover {
+.project-external-link:hover {
   color: #ffd078;
 }
 
-.instagram-link[hidden] {
+.project-external-link[hidden] {
   display: none !important;
 }
 
@@ -1165,7 +1165,7 @@ h1 {
   margin: 0;
 }
 
-.gallery-project .instagram-link {
+.gallery-project .project-external-link {
   margin-top: 10px;
 }
 
