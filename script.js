@@ -1,4 +1,3 @@
-
 /* =========================================================
    NAVIGATION
    ========================================================= */
@@ -348,7 +347,7 @@ const brandGalleries = {
       {
         title: "McDonald's Saw Everything I Am: Luis Lara",
         description: "Audiovisual project. Views: 5835. Likes: 398. Position: Filmmaker",
-        video: "",
+                video: "",
         instagram: "https://www.instagram.com/reel/DR0BqMdCaVD/?hl=es",
         instagramEmbed: "https://www.instagram.com/reel/DR0BqMdCaVD/?hl=es",
         orientation: "vertical"
@@ -599,8 +598,8 @@ const brandGalleries = {
       {
         title: "SpongeBob Collaboration",
         description: "Audiovisual project. Views: 32.7K. Likes: 444. Position: Filmmaker & Editor",
-        instagram: "https://www.instagram.com/reel/DSnzIwiksZr/?hl=es",
-        instagramEmbed: "https://www.instagram.com/reel/DSnzIwiksZr/?hl=es",
+        instagram: "https://www.instagram.com/reel/DSnzIwiksZr/",
+        instagramEmbed: "https://www.instagram.com/reel/DSnzIwiksZr/",
         orientation: "vertical"
       },
       {
@@ -648,8 +647,8 @@ const brandGalleries = {
       {
         title: "La Guaira Beach Dynamic 4",
         description: "Audiovisual project. Views: 12.2K. Likes: 381. Position: Editor",
-        instagram: "https://www.instagram.com/reel/DWxBOCqDh1T/?hl=es",
-        instagramEmbed: "https://www.instagram.com/reel/DWxBOCqDh1T/?hl=es",
+        instagram: "https://www.instagram.com/reel/DWxBOCqDh1T/",
+        instagramEmbed: "https://www.instagram.com/reel/DWxBOCqDh1T/",
         orientation: "vertical"
       },
       {
@@ -676,8 +675,8 @@ const brandGalleries = {
       {
         title: "La Guaira Beach Dynamic 2",
         description: "Audiovisual project. Views: 5201. Likes: 118. Position: Filmmaker & Editor",
-        instagram: "https://www.instagram.com/reel/DVPMA7ujo5_/?hl=es",
-        instagramEmbed: "https://www.instagram.com/reel/DVPMA7ujo5_/?hl=es",
+        instagram: "https://www.instagram.com/reel/DVPMA7ujo5_/",
+        instagramEmbed: "https://www.instagram.com/reel/DVPMA7ujo5_/",
         orientation: "vertical"
       },
       {
@@ -698,7 +697,7 @@ const brandGalleries = {
       {
         title: "EGR Valve 2026",
         description: "Audiovisual project. Views: 21.1K. Likes: 407. Position: Filmmaker & Editor",
-        instagram: "https://www.instagram.com/reel/DZGaVSWPc9E/?hl=es",
+                instagram: "https://www.instagram.com/reel/DZGaVSWPc9E/?hl=es",
         instagramEmbed: "https://www.instagram.com/reel/DZGaVSWPc9E/?hl=es",
         orientation: "vertical"
       },
@@ -1048,7 +1047,7 @@ const brandGalleries = {
         instagramEmbed: "https://www.instagram.com/reel/DPKXNYYkp9h/?hl=es",
         orientation: "vertical"
       },
-      {
+               {
         title: "Parkour",
         description: "Audiovisual project. Views: 1843. Likes: 65. Position: Filmmaker & Editor",
         instagram: "https://www.instagram.com/reel/DRVaHSPCJyp/?hl=es",
@@ -1272,7 +1271,7 @@ function createGalleryProject(project) {
   if (project.instagram) {
     const instagramLink = document.createElement("a");
 
-    instagramLink.className = "instagram-link";
+    instagramLink.className = "project-external-link";
     instagramLink.href = project.instagram;
     instagramLink.target = "_blank";
     instagramLink.rel = "noopener noreferrer";
